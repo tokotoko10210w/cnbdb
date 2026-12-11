@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9ff"><meta name="description" content="CEPCOM — შემოუერთდი ჩვენს საზოგადოებას.">
+  <title>CEPCOM — რეგისტრაცია</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="public-page">
+  <div class="ambient ambient-pink"></div><div class="ambient ambient-blue"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="index.html" aria-label="CEPCOM მთავარი"><span>CEP</span><span>COM</span><i></i></a>
+    <a class="admin-link" href="admin.html">ადმინისტრატორი <span>↗</span></a>
+  </header>
+  <main class="hero wrap">
+    <section class="intro">
+      <div class="eyebrow"><span class="pulse"></span> შენი ახალი დასაწყისი აქ იწყება</div>
+      <h1>შექმენი კავშირები.<br><span class="gradient-text">გახდი CEPCOM-ის ნაწილი.</span></h1>
+      <p class="lead">შემოგვიერთდი — რეგისტრაცია მარტივია და მხოლოდ რამდენიმე წამს წაგართმევს.</p>
+      <div class="mini-points"><div><b class="point pink">01</b><span>შეავსე მონაცემები</span></div><div><b class="point blue">02</b><span>დაადასტურე რეგისტრაცია</span></div><div><b class="point purple">03</b><span>მიიღე შეტყობინება ელფოსტაზე</span></div></div>
+      <div class="decor-card"><div class="decor-icon">✦</div><div><strong>კეთილი იყოს შენი მობრძანება!</strong><small>ერთი პატარა ნაბიჯი — ახალი შესაძლებლობები.</small></div><span class="sparkle">✧</span></div>
+    </section>
+    <section class="form-card" aria-labelledby="form-title">
+      <div class="card-top"><div class="card-mark">C<span>.</span></div><div class="secure-label"><span>●</span> უსაფრთხო რეგისტრაცია</div></div>
+      <h2 id="form-title">რეგისტრაცია</h2><p class="form-subtitle">შეიყვანე შენი მონაცემები ქვემოთ.</p>
+      <form id="register-form">
+        <label for="firstName">სახელი</label><div class="input-wrap"><span class="field-icon">✧</span><input id="firstName" name="firstName" autocomplete="given-name" placeholder="მაგ. ნიკა" required maxlength="60"></div>
+        <label for="lastName">გვარი</label><div class="input-wrap"><span class="field-icon">✧</span><input id="lastName" name="lastName" autocomplete="family-name" placeholder="მაგ. ბერიძე" required maxlength="60"></div>
+        <label for="email">ელფოსტა</label><div class="input-wrap"><span class="field-icon">＠</span><input id="email" name="email" type="email" autocomplete="email" placeholder="შენი ელფოსტა" required maxlength="254"></div>
+        <button class="submit-btn" type="submit"><span>რეგისტრაცია</span><b>→</b></button>
+        <p class="privacy-note">რეგისტრაციით თანხმდები, რომ შენი მონაცემები გამოყენებული იქნება რეგისტრაციის დასამუშავებლად.</p>
+        <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <footer class="footer wrap"><a class="brand small-brand" href="index.html"><span>CEP</span><span>COM</span><i></i></a><span>© <span id="year"></span> CEPCOM. ყველა უფლება დაცულია.</span><span class="footer-dot">შექმნილია ყურადღებით <b>♥</b></span></footer>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>

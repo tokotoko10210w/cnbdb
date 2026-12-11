@@ -1,0 +1,6 @@
+# Local secrets and CLI state
+.env
+.env.*
+!.env.example
+supabase/.temp/
+supabase/functions/.env
